@@ -1,1 +1,2 @@
-Welcome to the 1 wiki!   
+Welcome to the 1 wiki! 
+![wiki](https://raw.githubusercontent.com/fluffyball990401/1/main/d.JPG)
